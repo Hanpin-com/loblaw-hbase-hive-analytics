@@ -901,32 +901,6 @@ High-value transactions can increase the mean, so both the mean and median shoul
 
 ---
 
-# Final Submission Checklist
-
-- [x] Source dataset included
-- [x] Data-validation script included
-- [x] Malformed-record output included
-- [x] HBase table-creation script included
-- [x] HBase validation commands included
-- [x] Python HBase loader included
-- [x] Hive external-table script included
-- [x] Core and advanced HiveQL analytics included
-- [x] Transaction summary CSV included
-- [x] Python statistical-analysis script included
-- [x] Zeppelin notebook exported
-- [x] Final analysis report included
-- [x] Master Tasks 1–12 documented
-- [x] Screenshots organized by task
-- [x] Final Master Task 12 screenshots included
-- [x] README completed
-- [x] GitHub repository created
-- [x] Complete project pushed to GitHub
-- [x] GitHub repository screenshot included
-- [x] Final changes committed and pushed
-- [x] Git working tree confirmed clean
-
----
-
 # Conclusion
 
 This project demonstrates a complete big-data retail analytics workflow using HBase, Hive, Python, Pandas, Docker, and Apache Zeppelin.
